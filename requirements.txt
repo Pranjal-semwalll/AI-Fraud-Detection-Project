@@ -1,0 +1,11 @@
+streamlit>=1.38
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+fpdf2>=2.7
+python-dotenv>=1.0
+google-genai>=1.0
+
+# Only needed to run/edit notebooks/data_exploration.ipynb
+matplotlib>=3.8
+jupyter>=1.0
